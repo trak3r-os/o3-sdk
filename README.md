@@ -1,4 +1,32 @@
-# o3-sdk
+<p align="center">
+  <img src="logo/o3.png" alt="o3-sdk logo" width="360">
+</p>
+
+<h1 align="center">o3-sdk</h1>
+
+<p align="center"><b>Write your own instrument for the Polyend Tracker: you bring the sound and the screens, the kit does the rest.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg" alt="License: GPL-3.0-or-later"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C.svg" alt="C++17">
+  <img src="https://img.shields.io/badge/target-MK66%20Cortex--M4F-lightgrey.svg" alt="Target: MK66 Cortex-M4F">
+  <a href="docs/NEW-APP.md"><img src="https://img.shields.io/badge/tutorial-your%20first%20app-e5533d.svg" alt="Tutorial"></a>
+  <a href="AGENTS.md"><img src="https://img.shields.io/badge/for%20agents-AGENTS.md-555555.svg" alt="For coding agents"></a>
+</p>
+
+<p align="center">
+  <a href="https://o3chords.com/o3-sdk/"><b>Page</b></a> ·
+  <a href="docs/NEW-APP.md"><b>Tutorial</b></a> ·
+  <a href="docs/TOUR.md"><b>Tour in pictures</b></a> ·
+  <a href="docs/COOKBOOK.md"><b>Cookbook</b></a> ·
+  <a href="#quick-start-10-minutes"><b>Quick start</b></a>
+</p>
+
+<p align="center">
+  <a href="https://o3chords.com/o3-sdk/#film"><img src="docs/img/video.jpg" alt="The o3-sdk film: from an empty folder to an instrument that plays" width="720"></a>
+</p>
+
+<p align="center">From an empty folder to an instrument that plays, in under a minute.</p>
 
 A framework for instruments and grooveboxes on the Tracker hardware. **An app built with it is a whole firmware image**: it owns the screen,
 the pads, the buttons, the CPU and the memory. The kit is the library underneath: the machine bring-up, the UI toolkit, the audio engine, the
@@ -16,8 +44,9 @@ input conventions, a simulator, the build, the tests, the image, the release gat
 *What `tools/new_app.py` gives you, running in the simulator: one screen, one unit, the kit's header, knob strip and soft keys, a chord held on
 the pads. `docs/TOUR.md` shows the rest of what every app gets.*
 
-The first app is **[o3-303](https://github.com/trak3r-os/o3-303)**, an improved TB-303, in its own repository next to this one: the worked example of
-an app that uses o3-sdk as it is. `docs/NEW-APP.md` takes you from an empty directory to your own image on the unit.
+Two instruments are made with it, each in its own repository: **[o3-303](https://github.com/trak3r-os/o3-303)**, an acid bass machine, and
+**[o3-voc03er](https://github.com/trak3r-os/o3-voc03er)**, a vocoder. Both [run in a web page](https://o3chords.com/o3-303/), so you can hear what the kit gives before you
+write a line. `docs/NEW-APP.md` takes you from an empty directory to your own image on the unit.
 
 Unofficial; not affiliated with or endorsed by Polyend. "Tracker" is used only to describe the hardware it runs on.
 
@@ -114,8 +143,8 @@ inspects. `docs/NEW-APP.md` explains each one.
 | M2 | The MK66 platform: boot, display, input, LEDs, audio; a bootable `.ptf` image of an app | image built and statically gated; HELLO and o3-303 run on the unit over USB (2026-10-25, `docs/hw/2026-10-25-usb.md`); the eyes-and-hands card session is still pending (`docs/hw/2026-10-25.md`), so not closed |
 | M2b | USB console and install over USB, USB audio out, SD card (M2b-R); the system Config screen and the on-screen firmware switcher (F), the MIDI core and service with DIN and USB (MC, K, MD), the Power switch (P) | M2b-R verified on the unit over USB; F verified in part on the unit (2026-10-26, reported: Config opened and worked; the final INSTALL from the screen needs a finger); MC, K, P, MD built and host-tested (MD 5937691); M2b's unit round pending (MIDI, Power and the rest of round 2; `docs/M2B2-PLAN.md`, `docs/FRAMEWORK.md` section 10) |
 | M2c | The rest of the SDK: app files, audio in (line, microphone), recording, FM radio, USB stems and the computer's return stream, the card as a USB disk, the Config pages, MIDI learn, screenshots | built and host-tested, every slice reviewed; the unit round pending (`docs/M2C-PLAN.md`) |
-| M3 | o3-303 on the kit | in progress; its own repository `../o3-303` (`../o3-303/docs/DESIGN-303.md`) |
-| M4 | The HOOKS device (sample launcher, synced sampling) | planned |
+| M3 | o3-303 on the kit | released as pre-releases from [its own repository](https://github.com/trak3r-os/o3-303) |
+| M4 | A second instrument on the kit: [o3-voc03er](https://github.com/trak3r-os/o3-voc03er), a vocoder | released as pre-releases; the HOOKS sample launcher planned here before was cancelled on 2026-11-01 |
 | M5 | A port (Plaits is the obvious candidate) to prove the unit API | planned |
 | SDK | The app template and `tools/new_app.py`, the tutorial, agent docs | done on the host: the template is built and tested by `ctest -L template` (host and mk66); not tried by anyone but its author |
 
@@ -126,6 +155,17 @@ inspects. `docs/NEW-APP.md` explains each one.
 unit) · `sim/` the simulator · `templates/app/` the starter for a new app · `tests/` host tests · `docs/` · `tools/` (`ci.sh`, `remote_ci.sh`,
 `gate.py`, `new_app.py`, `o3install.py`, `fetch_toolchain.py`, `doc_images.py` for the pictures in `docs/img/`, the font, icon and logo converters) · `cmake/` (`o3sdk_app`, `o3sdk_unit`, `o3sdk_test_suite`, `o3sdk_app_test_suite`, the toolchain) · `.claude/` the agent
 harness · `third_party/` (see `THIRD_PARTY.md`).
+
+<!-- o3chords: the nine notes -->
+## One note of a chord
+
+Every project at [o3chords.com](https://o3chords.com/) is a note, and three notes make a chord. o3-sdk is the B of G major.
+
+| Chord | | | |
+|---|---|---|---|
+| **C major** | **C** · [o3Chords](https://o3chords.com/)<br>a chord instrument you build | **E** · [rpi-audio](https://o3chords.com/rpi-audio/)<br>a USB audio box on a Raspberry Pi 5 | **G** · [zero-synth](https://o3chords.com/zero-synth/)<br>a synth on a Raspberry Pi Zero |
+| **F major** | **F** · [track3r-os](https://o3chords.com/track3r-os/)<br>firmware for the Polyend Tracker | **A** · [o3-303](https://o3chords.com/o3-303/)<br>the Tracker as an acid bass machine | **C** · [o3-voc03er](https://o3chords.com/o3-voc03er/)<br>the Tracker as a vocoder |
+| **G major** | **B** · **o3-sdk**<br>the kit to write your own | **D** · [ScratchTJ](https://o3chords.com/scratchtj/)<br>a scratch deck you can print | **G** · [KuboShow](https://o3chords.com/kuboshow/)<br>live visuals and projection mapping |
 
 ## Licence and origin
 
