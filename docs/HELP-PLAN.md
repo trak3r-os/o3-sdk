@@ -40,7 +40,7 @@ o3-303 (its screens' texts).
 - HELLO's screen gets a `help()`, with a new scenario `apps/hello/scenarios/help.txt` whose frames are pinned (new keys in `tests/digests/hello.txt`; every existing pin unchanged).
 - New `tests/help_overlay_test.cpp`.
 - `docs/NEW-APP.md` gets one paragraph.
-- **Every file is o3sdk's own.** Before editing any existing file, diff it against `/home/anortes/Code/track3r-os` after the rename, as every kit step does.
+- **Every file is o3sdk's own.** Before editing any existing file, diff it against `../track3r-os` after the rename, as every kit step does.
 
 ```cpp
 // help.h
